@@ -1,0 +1,12 @@
+{
+  "name": "catfact-shortest-lastpage",
+  "version": "1.0.0",
+  "description": "Скрипт для получения самого короткого факта о котах с последней страницы API catfact.ninja",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
