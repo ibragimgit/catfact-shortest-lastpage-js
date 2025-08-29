@@ -1,9 +1,9 @@
 # catfact-shortest-lastpage (Node.js)
 
-Скрипт получает самый короткий факт о котах (по количеству символов) с последней страницы публичного API [catfact.ninja](https://catfact.ninja/facts).
+Скрипт получает самый короткий факт о котах с последней страницы публичного API [catfact.ninja](https://catfact.ninja/facts).
 
 ## Что делает скрипт
-1. Делает GET-запрос на `https://catfact.ninja/facts` (первая страница).
+1. Делает GET-запрос на `https://catfact.ninja/facts`.
 2. Извлекает `total` и `per_page`.
 3. Вычисляет номер последней страницы.
 4. Делает GET-запрос `?page=last_page`.
@@ -22,7 +22,7 @@
 
 ## Установка и запуск
 ```bash
-git clone <URL_вашего_репозитория>
+git clone https://github.com/ibragimgit/catfact-shortest-lastpage-js
 cd catfact-shortest-lastpage-js
-npm install   # (если добавите зависимости)
+npm install
 npm start
